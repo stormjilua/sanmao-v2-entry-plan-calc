@@ -1,0 +1,8 @@
+plan_id,plan_name,billing_cycle,price_cny,monthly_quota_gb,annual_total_gb,device_limit,annual_cost_12m_cny,effective_monthly_cny,notes
+lite_year,轻量套餐,annual,3.00,5,60,unlimited,3.00,0.25,最低门槛年付，适合轻量应急与保号
+small_year,小流量套餐,annual,12.99,120,1440,unlimited,12.99,1.08,卡片标价12.99元/年（介绍文字另见12.9元，以结算页为准）
+mid_year,中流量套餐,annual,19.99,200,2400,unlimited,19.99,1.67,常规日常多终端年付档
+mid_large_year,中大流量套餐,annual,29.90,500,6000,unlimited,29.90,2.49,卡片标价29.90元/年（介绍文字另见29.99元，以结算页为准）
+large_month,大流量套餐,monthly,5.00,1200,14400,unlimited,60.00,5.00,按月结算，适合先测大流量或阶段性高耗
+xlarge_month,超大流量套餐,monthly,8.00,3000,36000,unlimited,96.00,8.00,按月结算，适合超高流量短期冲刺
+onetime_1000g,不限时套餐,onetime,25.99,0,1000,unlimited,25.99,2.17,一次性1000G用完为止，折算月均按12个月参考
